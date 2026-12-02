@@ -7565,7 +7565,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "18.2R"
+		(property "Value" "18R"
 			(at 284.226 94.742 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7598,7 +7598,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 18.2 Ohm 1% 250mW 1206 thick film"
+		(property "Description" "RES 18 Ohm 1% 500mW 1206 thick film (was 18.2R 250mW: ~250mW dissipated at 1W input)"
 			(at 288.036 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -7620,7 +7620,7 @@
 				)
 			)
 		)
-		(property "manf#" "FRC1206F18R2TS"
+		(property "manf#" "FRP1206F18R0TS"
 			(at 288.036 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -7642,7 +7642,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5126139"
+		(property "LCSC" "C7468250"
 			(at 288.036 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -13379,7 +13379,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "18.2R"
+		(property "Value" "18R"
 			(at 284.226 205.232 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13412,7 +13412,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 18.2 Ohm 1% 250mW 1206 thick film"
+		(property "Description" "RES 18 Ohm 1% 500mW 1206 thick film (was 18.2R 250mW: ~250mW dissipated at 1W input)"
 			(at 288.036 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -13434,7 +13434,7 @@
 				)
 			)
 		)
-		(property "manf#" "FRC1206F18R2TS"
+		(property "manf#" "FRP1206F18R0TS"
 			(at 288.036 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -13456,7 +13456,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5126139"
+		(property "LCSC" "C7468250"
 			(at 288.036 201.93 0)
 			(hide yes)
 			(show_name no)
